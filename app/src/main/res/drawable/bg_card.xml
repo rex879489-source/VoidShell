@@ -1,0 +1,21 @@
+<resources>
+    <style name="Theme.VoidShell" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/void_black</item>
+        <item name="android:statusBarColor">@color/void_black</item>
+        <item name="android:navigationBarColor">@color/void_black</item>
+        <item name="colorPrimary">@color/void_accent</item>
+        <item name="colorSurface">@color/void_surface</item>
+        <item name="colorOnSurface">@color/void_text</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.VoidDialog</item>
+    </style>
+
+    <style name="Theme.VoidShell.Fullscreen" parent="Theme.VoidShell">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/void_black</item>
+    </style>
+
+    <style name="ThemeOverlay.VoidDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:background">@color/void_surface</item>
+        <item name="colorSurface">@color/void_surface</item>
+    </style>
+</resources>
