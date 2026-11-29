@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_apps" android:icon="@drawable/ic_apps" android:title="Apps" />
+    <item android:id="@+id/nav_perms" android:icon="@drawable/ic_shield" android:title="Permissions" />
+    <item android:id="@+id/nav_storage" android:icon="@drawable/ic_storage" android:title="Storage" />
+</menu>
